@@ -1,4 +1,6 @@
 DX: Het gekozen framework
+Eleventy, ook bekend als 11ty, is een statische sitegenerator die websites maakt op basis van [HTML](https://kinsta.com/knowledgebase/what-is-html/), [CSS](https://kinsta.com/nl/blog/css-best-practices/) en [JavaScript](https://kinsta.com/javascript/) zonder dat daar databases en [backend](https://kinsta.com/nl/blog/backend-vs-frontend/) programmeertalen voor nodig zijn.
+
 #### Functie
 De basis van de ontwikkelervaring ligt in de functie van een ontwikkeltool. Een mooie interface of een marketingverhaal doen niet zo veel als de functionaliteit slecht is. Als het niet werkt, is er geen DX.
 
