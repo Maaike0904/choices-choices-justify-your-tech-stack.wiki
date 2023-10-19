@@ -10,4 +10,4 @@ Het is dus van belang dat de website snel en toegankelijk is voor alle soorten a
 #### Eleventy
 <img width="637" alt="Scherm­afbeelding 2023-10-19 om 15 50 59" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/92bf5274-f70e-4a88-9e16-de22ead68eb6">
 <br>
-> "Eleventy staat bekend om zowel zijn lichtgewicht kern in de vorm van snelle installaties/builds als lichtgewicht site-uitvoer in de vorm van snelle sites!"
+> Eleventy staat bekend om zowel zijn lichtgewicht kern in de vorm van snelle installaties/builds als lichtgewicht site-uitvoer in de vorm van snelle sites!
