@@ -1,1 +1,3 @@
-Welcome to the choices-choices-justify-your-tech-stack wiki!
+* User eXperience (UX)
+* Developer eXperience (DX)
+* Content Management eXperience (CMX)
