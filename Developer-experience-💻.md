@@ -1,3 +1,5 @@
+![eleventy-logo-C970007E68-seeklogo com](https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/f162db66-cbda-4dda-8877-7726026e9f4f)
+
 DX: Het gekozen framework
 Eleventy, ook bekend als 11ty, is een statische sitegenerator die websites maakt op basis van [HTML](https://kinsta.com/knowledgebase/what-is-html/), [CSS](https://kinsta.com/nl/blog/css-best-practices/) en [JavaScript](https://kinsta.com/javascript/) zonder dat daar databases en [backend](https://kinsta.com/nl/blog/backend-vs-frontend/) programmeertalen voor nodig zijn.
 
