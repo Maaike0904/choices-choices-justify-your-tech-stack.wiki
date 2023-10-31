@@ -14,8 +14,8 @@ Volgens de intro tekst over 11ty zou de performance fenomenaal moeten zijn. Er i
 <br> _Hier zie je dat best een groot aantal websites met 11ty is gebouwd._
 
 We zoomen in op [Labyl.app](https://www.laybl.app/), deze website staat op nummer 2 van Speedlify.
+<img width="678" alt="Scherm­afbeelding 2023-10-31 om 12 34 14" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/766362bb-a4ef-4aa3-9d27-ec194f639db3">
 <img width="678" alt="Scherm­afbeelding 2023-10-31 om 12 35 05" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/28045504-1332-4a88-b9ad-7243313e3e66">
-<img width="602" alt="Scherm­afbeelding 2023-10-31 om 12 34 14" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/766362bb-a4ef-4aa3-9d27-ec194f639db3">
 <br> _Je ziet hier dat de waardes van de performance erg goed scoren_
 
 #### Betrouwbaarheid
