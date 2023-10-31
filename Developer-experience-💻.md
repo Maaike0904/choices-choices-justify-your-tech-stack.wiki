@@ -1,14 +1,15 @@
 DX: Het gekozen framework
 Eleventy, ook bekend als 11ty, is een statische sitegenerator die websites maakt op basis van [HTML](https://kinsta.com/knowledgebase/what-is-html/), [CSS](https://kinsta.com/nl/blog/css-best-practices/) en [JavaScript](https://kinsta.com/javascript/) zonder dat daar databases en [backend](https://kinsta.com/nl/blog/backend-vs-frontend/) programmeertalen voor nodig zijn.
 
-Eleventy staat bekend om zijn eenvoud en flexibiliteit, omdat het je niet dwingt om slechts één templatetaal of framework te gebruiken. Het ondersteunt meer dan 10 templatetalen en je kunt er zelfs zoveel gebruiken als je wilt in een enkel project:
-<img width="690" alt="Scherm­afbeelding 2023-10-19 om 16 38 22" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/61205957-97a6-4132-acf6-5cd924f33fb9">
-Bron: https://kinsta.com/nl/blog/eleventy/
+`Eleventy (11ty) is a simple to use, powerful static site generator that is capable of mixing template languages. Content can be written with Markdown or one of the other ten template languages. Or, dynamically create pages from local data or external sources that are compiled at build time. It has zero client-side JavaScript dependencies, so your site is truly static. This leads to phenomenal performance out of the box, as you can see from all the 💯 [listed on Speedlify](https://www.11ty.dev/speedlify/).`
 
 #### Functie
 De basis van de ontwikkelervaring ligt in de functie van een ontwikkeltool. Een mooie interface of een marketingverhaal doen niet zo veel als de functionaliteit slecht is. Als het niet werkt, is er geen DX.
 
 #### Performance
+Volgens de intro tekst over 11ty zou de performance fenomenaal moeten zijn. Er is een 💯 lijst met alle websites die 100 scoren op het gebied van performance. Hier een paar voorbeelden:
+
+
 #### Betrouwbaarheid
 Naast dat de tool moet werken, is het belangrijk dat de tool goede performance heeft en betrouwbaar is. Elk softwareproduct heeft bugs, maar hoe daar mee om gegaan wordt is belangrijk. Is er een groot ontwikkelteam en zijn er regelmatig updates en releases dan verhoogt dat de ontwikkelervaring.
 
