@@ -15,5 +15,8 @@ Eleventy is (zoals de meeste sitegeneratoren) niet nauw gekoppeld aan een specif
 Ik heb met Justus besproken dat Markdown ook heel goed werk om je content te kunnen aanpassen. Dit kan dan via github.
 Neem als voorbeeld je Readme.md
 
+Markdown is een eenvoudige en gemakkelijk te gebruiken opmaaktaal. Het vergemakkelijkt het creëren van een opgemaakte tekst die gemakkelijk te begrijpen en voor mensen leesbaar is in het bronformaat.
 
+Een Markdown-bestand wordt normaal gesproken weergegeven als een tekstbestand met de extensie .md. Markdown wordt veel gebruikt in tekstgestuurde inhoudstoepassingen, zoals:
+<img width="604" alt="Scherm­afbeelding 2023-10-31 om 22 14 36" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/909b9b06-d87f-4b57-a1d1-cfb180b2b905">
 
