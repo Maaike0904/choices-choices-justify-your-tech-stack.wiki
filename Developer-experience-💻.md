@@ -5,7 +5,7 @@ _"Eleventy (11ty) is a simple to use, powerful static site generator that is cap
 ## Functie
 Het gekozen framework Eleventy, ook bekend als 11ty, is een statische sitegenerator die websites maakt op basis van [HTML](https://kinsta.com/knowledgebase/what-is-html/), [CSS](https://kinsta.com/nl/blog/css-best-practices/) en [JavaScript](https://kinsta.com/javascript/) zonder dat daar databases en [backend](https://kinsta.com/nl/blog/backend-vs-frontend/) programmeertalen voor nodig zijn.
 
-Als je kijkt binnen de statische site generators op [Speedlify](https://www.speedlify.dev/ssg/), staat 11ty op de eerste plek.
+Als je kijkt binnen de statische site generators op [Speedlify](https://www.speedlify.dev/ssg/), staat 11ty op de eerste plek! 🏆
 
 <img width="802" alt="Scherm­afbeelding 2023-10-31 om 13 47 08" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/1fdc4068-8f80-491e-a934-873b320b96e1">
 
