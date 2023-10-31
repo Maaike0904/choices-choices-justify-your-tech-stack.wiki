@@ -11,4 +11,9 @@ Eleventy is (zoals de meeste sitegeneratoren) niet nauw gekoppeld aan een specif
 ### CMS Opties
 <img width="657" alt="Scherm­afbeelding 2023-10-31 om 14 49 25" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/3e351bc3-8130-4149-afaa-b6eddaf99a14">
 
+### Markdown
+Ik heb met Justus besproken dat Markdown ook heel goed werk om je content te kunnen aanpassen. Dit kan dan via github.
+Neem als voorbeeld je Readme.md
+
+
 
