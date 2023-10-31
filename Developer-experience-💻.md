@@ -1,13 +1,16 @@
 DX: Het gekozen framework
 Eleventy, ook bekend als 11ty, is een statische sitegenerator die websites maakt op basis van [HTML](https://kinsta.com/knowledgebase/what-is-html/), [CSS](https://kinsta.com/nl/blog/css-best-practices/) en [JavaScript](https://kinsta.com/javascript/) zonder dat daar databases en [backend](https://kinsta.com/nl/blog/backend-vs-frontend/) programmeertalen voor nodig zijn.
 
-`Eleventy (11ty) is a simple to use, powerful static site generator that is capable of mixing template languages. Content can be written with Markdown or one of the other ten template languages. Or, dynamically create pages from local data or external sources that are compiled at build time. It has zero client-side JavaScript dependencies, so your site is truly static. This leads to phenomenal performance out of the box, as you can see from all the 💯 [listed on Speedlify](https://www.11ty.dev/speedlify).`
+_Eleventy (11ty) is a simple to use, powerful static site generator that is capable of mixing template languages. Content can be written with Markdown or one of the other ten template languages. Or, dynamically create pages from local data or external sources that are compiled at build time. It has zero client-side JavaScript dependencies, so your site is truly static. This leads to phenomenal performance out of the box, as you can see from all the 💯 [listed on Speedlify](https://www.11ty.dev/speedlify)._
 
 #### Functie
 De basis van de ontwikkelervaring ligt in de functie van een ontwikkeltool. Een mooie interface of een marketingverhaal doen niet zo veel als de functionaliteit slecht is. Als het niet werkt, is er geen DX.
 
 #### Performance
-Volgens de intro tekst over 11ty zou de performance fenomenaal moeten zijn. Er is een 💯 lijst met alle websites die 100 scoren op het gebied van performance. Hier een paar voorbeelden:
+Volgens de intro tekst over 11ty zou de performance fenomenaal moeten zijn. Er is een 💯 lijst met alle websites die 100 scoren op het gebied van performance. Hier een deel van de lijst:
+<img width="820" alt="Scherm­afbeelding 2023-10-31 om 12 19 23" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/05ba638e-f2a7-4997-820f-4f0951da1bb6">
+<br> _Hier zie je dat best een groot aantal websites met 11ty is gebouwd._
+
 
 
 #### Betrouwbaarheid
