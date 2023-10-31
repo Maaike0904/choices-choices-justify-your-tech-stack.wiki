@@ -8,6 +8,8 @@ Eleventy, ook bekend als 11ty, is een statische sitegenerator die websites maakt
 ## Functie
 De basis van de ontwikkelervaring ligt in de functie van een ontwikkeltool. Een mooie interface of een marketingverhaal doen niet zo veel als de functionaliteit slecht is. Als het niet werkt, is er geen DX.
 
+<img width="502" alt="Scherm­afbeelding 2023-10-31 om 13 47 08" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/1fdc4068-8f80-491e-a934-873b320b96e1">
+
 ## Performance
 Volgens de intro tekst over 11ty zou de performance fenomenaal moeten zijn. Er is een 💯 lijst te vinden op [Speedlify](https://www.11ty.dev/speedlify) met alle websites die 100 scoren op het gebied van performance. Hier een deel van de lijst:
 <img width="820" alt="Scherm­afbeelding 2023-10-31 om 12 19 23" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/05ba638e-f2a7-4997-820f-4f0951da1bb6">
