@@ -44,13 +44,11 @@ Ik heb op github nog een pagina gevonden over [Milestones](https://github.com/11
 ## Gemak
 Gemak gaat bij DX niet alleen over het gebruiken van de tool zelf maar ook over documentatie, communities, knowledge bases, shortcuts, snippets, filters, etcetera. Al deze dingen dragen bij aan ontwikkelervaring.
 
-
-
 #### Documentatie
 Er is veel op internet over Eleventy. Je hebt bijvoorbeeld [11ty Rocks!](https://11ty.rocks/), de [Github pagina](https://github.com/11ty) van 11ty, de [documentatie website](https://www.11ty.dev/)
-<img width="289" alt="Scherm­afbeelding 2023-10-31 om 14 09 49" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/99091a15-73e2-40e2-9893-0894ca9f044f">
-<img width="246" alt="Scherm­afbeelding 2023-10-31 om 14 10 02" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/dc9e2807-734b-456e-b817-e88f1d074d45">
-<img width="212" alt="Scherm­afbeelding 2023-10-31 om 14 10 26" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/e87d533f-96ec-4492-a615-75e67301d232">
+<br><img width="489" alt="Scherm­afbeelding 2023-10-31 om 14 09 49" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/99091a15-73e2-40e2-9893-0894ca9f044f">
+<img width="446" alt="Scherm­afbeelding 2023-10-31 om 14 10 02" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/dc9e2807-734b-456e-b817-e88f1d074d45">
+<br><img width="512" alt="Scherm­afbeelding 2023-10-31 om 14 10 26" src="https://github.com/Maaike0904/choices-choices-justify-your-tech-stack/assets/112861144/e87d533f-96ec-4492-a615-75e67301d232">
 
 
 #### Community
