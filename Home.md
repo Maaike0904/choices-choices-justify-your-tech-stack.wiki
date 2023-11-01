@@ -7,7 +7,7 @@ Ik heb onderzoek gedaan over de gekozen tech-stack. Tijdens het onderzoeken van 
 De gekozen tech-stack:
 
 * Eleventy
-* Cloud canon
+* Markdown
 
 Defenitions of done:
 * Je hebt een tech-stack onderzocht op basis van User experience, Developer experience en Content management experience.
